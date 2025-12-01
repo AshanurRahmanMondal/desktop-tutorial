@@ -1,4 +1,4 @@
-Problem 1: Reverse the Array (Neha’s Diary Entries)
+ Reverse the Array (Neha’s Diary Entries)
 🧩 Problem Story:
 
 Neha keeps a diary of her daily exercise times (in minutes).
@@ -55,3 +55,4 @@ int main() {
     return 0;
 
 }
+

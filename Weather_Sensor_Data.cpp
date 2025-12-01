@@ -1,4 +1,4 @@
-Problem 2: Count Positive and Negative Numbers (Weather Sensor Data)
+ Count Positive and Negative Numbers (Weather Sensor Data)
 🧩 Problem Story:
 
 A weather station records temperature readings during the day.
@@ -64,3 +64,4 @@ int main() {
     return 0;
 
 }
+
